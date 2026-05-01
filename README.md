@@ -2,7 +2,7 @@
 
 Class materials for the [Coleridge Initiative](https://coleridgeinitiative.org) Applied Data Analytics training delivered as part of the **[State IMPACT Collaborative](https://coleridgeinitiative.org/state-impact-collaborative)**.
 
-The published book is available at: **https://coleridge-initiative.github.io/ada_impact_2026/**
+The published book is available at: **https://Coleridge-Data-For-Impact.github.io/ada_impact_2026/**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19052284.svg)](https://doi.org/10.5281/zenodo.19052284)
 
